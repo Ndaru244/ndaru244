@@ -87,9 +87,9 @@ def fetch():
     data = graphql(
         f"""
         query {{
-          prs: search(query: "author:{USER} type:pr", type: ISSUE) {{ issueCount }}
-          issues: search(query: "author:{USER} type:issue", type: ISSUE) {{ issueCount }}
           user(login: "{USER}") {{
+            pullRequests(states: [OPEN, CLOSED, MERGED]) {{ totalCount }}
+            issues(states: [OPEN, CLOSED]) {{ totalCount }}
             repositories(first: 100, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {{
               nodes {{
                 stargazerCount
@@ -129,8 +129,8 @@ def fetch():
     return {
         "stars": stars,
         "commits": commits,
-        "prs": data["prs"]["issueCount"],
-        "issues": data["issues"]["issueCount"],
+        "prs": user["pullRequests"]["totalCount"],
+        "issues": user["issues"]["totalCount"],
         "contribs": sum(days.values()),
         "current": current,
         "longest": longest,
