@@ -51,9 +51,9 @@ Cases: [ndaru-portfolio.web.app](https://ndaru-portfolio.web.app/)
 ### GitHub Statistics
 
 <p align="center">
-  <img src="./stats/overview.svg" height="195" alt="GitHub stats for Ndaru244" />
-  <img src="./stats/languages.svg" height="195" alt="Top languages for Ndaru244" />
+  <img src="./stats/overview.svg" height="176" alt="Public GitHub activity for Ndaru244" />
+  <img src="./stats/languages.svg" height="176" alt="Languages on public repositories" />
 </p>
 <p align="center">
-  <img src="./stats/streak.svg" height="195" alt="Contribution streak for Ndaru244" />
+  <img src="./stats/contributions.svg" height="152" alt="Contributions in the last 12 months" />
 </p>
