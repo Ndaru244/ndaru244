@@ -2,59 +2,49 @@
 
 # Ndaru Langgeng Santosa
 
-**UI/UX Designer**
-Tangerang, Indonesia
+**UI/UX Designer & Software Engineer**
+Tangerang, Indonesia · Open to full-time, contract, and freelance
 
-[Email](mailto:ndarulanggeng110@gmail.com) • [LinkedIn](https://www.linkedin.com/in/ndaru-langgeng-santosa-2b926b1a6/) • [Dribbble](https://dribbble.com/ndarul244) • [GitHub](https://github.com/Ndaru244)
+[Portfolio](https://ndaru-portfolio.web.app/) • [Email](mailto:ndarulanggeng110@gmail.com) • [LinkedIn](https://www.linkedin.com/in/ndaru-langgeng-santosa-2b926b1a6/) • [Dribbble](https://dribbble.com/ndaru244)
 
 ---
 
-### About Me
+### About
 
-I am a passionate **UI/UX Designer** focused on creating intuitive and aesthetically pleasing digital experiences. While my core expertise lies in design, research, and prototyping, I also have a strong interest in **Web Development**.
+I bridge user-centered design and software engineering. I design interfaces from research, then ship them as production web and mobile.
 
-I utilize my development skills to better understand technical constraints and to build functional prototypes. I am currently expanding my knowledge in modern frontend technologies to further bridge the gap between design and code.
-
-**Philosophy:** User-first design, code-supported solutions.
+Design decisions that survive code, and code that respects the user.
 
 </div>
 
-| Category                    | Skills                                                                |
-| :-------------------------- | :-------------------------------------------------------------------- |
-| **Primary: Design**         | Figma, Inkscape, Prototyping, User Research, Information Architecture |
-| **Development**             | HTML5, CSS3, JavaScript, Bootstrap, CodeIgniter 4                     |
-| **Learning Path**           | React, Next.js, Tailwind CSS, Flutter                                 |
-| **Development Environment** | Linux (Fedora), Git, Windows (Design Workflow)                        |
+| Track | What I use |
+| :-- | :-- |
+| **Design** | Figma, Prototyping, Wireframing, User Research, Design System, UI Design |
+| **Engineering** | React, Next.js, TypeScript, Redux Toolkit, Laravel, Inertia, Tailwind CSS, PHP, MySQL |
 
-### Featured Projects
+### Selected work
 
-#### **Sialam App** | UI/UX Designer
+#### **HYROC** | Frontend
 
-_Mountain climbing application focused on user experience._
+E-procurement for Pertamina Patra Niaga, via PT Tarung Bersama Teknologi. Tender opening through negotiation, a shared offer-domain kernel, and dynamic menu-based RBAC. React 19.
 
-- Facilitated user research and iterative prototyping.
-- Improved overall app usability by 25% through research-backed design.
+#### **ArCore** | Frontend
 
-#### **School Management System** | Fullstack
+Operations UI for Arsari Tambang: Data Offshore, Production & Cost, Timesheet & Equipment. Next.js, TypeScript, Redux Toolkit.
 
-_A digital solution for institutional management._
+#### **Sadulas** | Fullstack
 
-- Designed intuitive dashboard interfaces for school administrators.
-- Developed core management features using CodeIgniter 4 and MySQL.
+School platform for SDN Sunter Agung 12 PG. Laravel, Inertia, and React: CMS, letters, student records, attendance, and extracurricular reports in one product.
 
-#### **Crooked Indonesia** | Backend
+#### **Solvera Corporate Revamp** | UI/UX
 
-_E-catalog platform for a local fashion brand._
+Heuristic audit and visual revamp of solvera.id. Responsive components, a Figma style guide, and handoff to an external developer.
 
-- Optimized custom logic for product classification and navigation.
-- Balanced aesthetic presentation with backend efficiency.
+#### **SIALAM** | UI/UX
 
-#### **Omhut Parkopi** | Fullstack
+Mountain-permit app for Bhinneka Alam Nusantara. Team invites, a reusable Figma design system, and prototypes. Usability tests raised task completion by 25%.
 
-_Self-service application for coffee shop operations._
-
-- Created a seamless digital ordering experience for customers.
-- Integrated inventory management with a functional user interface.
+Cases: [ndaru-portfolio.web.app](https://ndaru-portfolio.web.app/)
 
 ---
 
