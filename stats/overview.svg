@@ -1,12 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="430" height="195" viewBox="0 0 430 195" role="img">
-  <rect width="430" height="195" rx="4.5" fill="#1a1b27"/>
-<text x="25" y="36" fill="#70a5fd" font-size="16" font-weight="600" font-family="Segoe UI, Ubuntu, Sans-Serif" text-anchor="start">Ndaru244's GitHub Stats</text>
-<text x="25" y="84" fill="#38bdae" font-size="22" font-weight="700" font-family="Segoe UI, Ubuntu, Sans-Serif" text-anchor="start">3</text>
-<text x="25" y="104" fill="#38bdae" font-size="12" font-weight="400" font-family="Segoe UI, Ubuntu, Sans-Serif" text-anchor="start">Total Stars</text>
-<text x="25" y="150" fill="#38bdae" font-size="22" font-weight="700" font-family="Segoe UI, Ubuntu, Sans-Serif" text-anchor="start">368</text>
-<text x="25" y="170" fill="#38bdae" font-size="12" font-weight="400" font-family="Segoe UI, Ubuntu, Sans-Serif" text-anchor="start">Total Commits</text>
-<text x="230" y="84" fill="#38bdae" font-size="22" font-weight="700" font-family="Segoe UI, Ubuntu, Sans-Serif" text-anchor="start">28</text>
-<text x="230" y="104" fill="#38bdae" font-size="12" font-weight="400" font-family="Segoe UI, Ubuntu, Sans-Serif" text-anchor="start">Total PRs</text>
-<text x="230" y="150" fill="#38bdae" font-size="22" font-weight="700" font-family="Segoe UI, Ubuntu, Sans-Serif" text-anchor="start">0</text>
-<text x="230" y="170" fill="#38bdae" font-size="12" font-weight="400" font-family="Segoe UI, Ubuntu, Sans-Serif" text-anchor="start">Total Issues</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="176" viewBox="0 0 420 176" role="img">
+  <rect width="420" height="176" rx="8" fill="#1a1b27"/>
+<text x="22" y="32" fill="#7aa2f7" font-size="15" font-weight="600" font-family="Segoe UI, Ubuntu, Sans-Serif" text-anchor="start">Activity</text>
+<line x1="22" y1="46" x2="398" y2="46" stroke="#24283b" stroke-width="1"/>
+<text x="22" y="90" fill="#c0caf5" font-size="26" font-weight="600" font-family="Segoe UI, Ubuntu, Sans-Serif" text-anchor="start">13</text>
+<text x="22" y="110" fill="#565f89" font-size="12" font-weight="400" font-family="Segoe UI, Ubuntu, Sans-Serif" text-anchor="start">Repos</text>
+<text x="216" y="90" fill="#c0caf5" font-size="26" font-weight="600" font-family="Segoe UI, Ubuntu, Sans-Serif" text-anchor="start">368</text>
+<text x="216" y="110" fill="#565f89" font-size="12" font-weight="400" font-family="Segoe UI, Ubuntu, Sans-Serif" text-anchor="start">Commits</text>
+<text x="22" y="148" fill="#c0caf5" font-size="26" font-weight="600" font-family="Segoe UI, Ubuntu, Sans-Serif" text-anchor="start">28</text>
+<text x="22" y="168" fill="#565f89" font-size="12" font-weight="400" font-family="Segoe UI, Ubuntu, Sans-Serif" text-anchor="start">Pull requests</text>
+<text x="216" y="148" fill="#c0caf5" font-size="26" font-weight="600" font-family="Segoe UI, Ubuntu, Sans-Serif" text-anchor="start">712</text>
+<text x="216" y="168" fill="#565f89" font-size="12" font-weight="400" font-family="Segoe UI, Ubuntu, Sans-Serif" text-anchor="start">Last 12 months</text>
 </svg>
