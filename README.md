@@ -51,9 +51,9 @@ Cases: [ndaru-portfolio.web.app](https://ndaru-portfolio.web.app/)
 ### GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ndaru244&show_icons=true&theme=tokyonight&hide_border=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ndaru244&layout=compact&theme=tokyonight&hide_border=true" height="150" />
+  <img src="./stats/overview.svg" height="195" alt="GitHub stats for Ndaru244" />
+  <img src="./stats/languages.svg" height="195" alt="Top languages for Ndaru244" />
 </p>
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ndaru244&theme=tokyonight&hide_border=true" height="150" />
+  <img src="./stats/streak.svg" height="195" alt="Contribution streak for Ndaru244" />
 </p>

@@ -1,0 +1,26 @@
+name: Refresh GitHub stats
+
+on:
+  schedule:
+    - cron: "15 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render stats
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          STATS_OUT: stats
+        run: python3 .github/render_stats.py
+      - name: Commit stats
+        run: |
+          git add stats/*.svg
+          git diff --staged --quiet && exit 0
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Refresh GitHub stats"
+          git push
