@@ -112,7 +112,7 @@ def fetch():
     languages = {}
     colors = {}
     for repo in repos:
-        if repo["name"] == USER:
+        if repo["name"].lower() == USER.lower():
             continue
         target = ((repo.get("defaultBranchRef") or {}).get("target") or {})
         commits += (target.get("history") or {}).get("totalCount") or 0
