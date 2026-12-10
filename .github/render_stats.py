@@ -92,6 +92,7 @@ def fetch():
             issues(states: [OPEN, CLOSED]) {{ totalCount }}
             repositories(first: 100, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {{
               nodes {{
+                name
                 stargazerCount
                 defaultBranchRef {{ target {{ ... on Commit {{ history {{ totalCount }} }} }} }}
                 languages(first: 8, orderBy: {{field: SIZE, direction: DESC}}) {{
@@ -111,6 +112,8 @@ def fetch():
     languages = {}
     colors = {}
     for repo in repos:
+        if repo["name"] == USER:
+            continue
         target = ((repo.get("defaultBranchRef") or {}).get("target") or {})
         commits += (target.get("history") or {}).get("totalCount") or 0
         for edge in repo["languages"]["edges"]:
