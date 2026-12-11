@@ -8,7 +8,7 @@
 <text x="378" y="78" fill="#565f89" font-size="12" font-weight="400" font-family="Segoe UI, Ubuntu, Sans-Serif" text-anchor="end">66%</text>
 <text x="22" y="110" fill="#a9b1d6" font-size="12" font-weight="400" font-family="Segoe UI, Ubuntu, Sans-Serif" text-anchor="start">PHP</text>
 <rect x="118" y="101" width="188" height="8" rx="4" fill="#24283b"/>
-<rect x="118" y="101" width="41" height="8" rx="4" fill="#4F5D95"/>
+<rect x="118" y="101" width="40" height="8" rx="4" fill="#4F5D95"/>
 <text x="378" y="110" fill="#565f89" font-size="12" font-weight="400" font-family="Segoe UI, Ubuntu, Sans-Serif" text-anchor="end">22%</text>
 <text x="22" y="142" fill="#a9b1d6" font-size="12" font-weight="400" font-family="Segoe UI, Ubuntu, Sans-Serif" text-anchor="start">CSS</text>
 <rect x="118" y="133" width="188" height="8" rx="4" fill="#24283b"/>
