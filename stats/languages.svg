@@ -4,8 +4,8 @@
 <line x1="22" y1="46" x2="378" y2="46" stroke="#24283b" stroke-width="1"/>
 <text x="22" y="78" fill="#a9b1d6" font-size="12" font-weight="400" font-family="Segoe UI, Ubuntu, Sans-Serif" text-anchor="start">JavaScript</text>
 <rect x="118" y="69" width="188" height="8" rx="4" fill="#24283b"/>
-<rect x="118" y="69" width="124" height="8" rx="4" fill="#f1e05a"/>
-<text x="378" y="78" fill="#565f89" font-size="12" font-weight="400" font-family="Segoe UI, Ubuntu, Sans-Serif" text-anchor="end">66%</text>
+<rect x="118" y="69" width="123" height="8" rx="4" fill="#f1e05a"/>
+<text x="378" y="78" fill="#565f89" font-size="12" font-weight="400" font-family="Segoe UI, Ubuntu, Sans-Serif" text-anchor="end">65%</text>
 <text x="22" y="110" fill="#a9b1d6" font-size="12" font-weight="400" font-family="Segoe UI, Ubuntu, Sans-Serif" text-anchor="start">PHP</text>
 <rect x="118" y="101" width="188" height="8" rx="4" fill="#24283b"/>
 <rect x="118" y="101" width="40" height="8" rx="4" fill="#4F5D95"/>
